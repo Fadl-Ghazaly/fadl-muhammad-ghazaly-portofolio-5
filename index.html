@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fadl Muhammad Ghazaly — Junior Web Developer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-theme="light">
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <div class="nav fade">
+        <div class="brand">Fadl Muhammad Ghazaly</div>
+        <nav>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button id="themeToggle" class="btn">🌙</button>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <main id="home" class="hero fade">
+      <div class="avatar">
+        <img src="/img/Foto Saya.jpg" alt="Foto Fadl" />
+      </div>
+      <div>
+        <h1>Fadl Muhammad Ghazaly <span class="muted">— Junior Web Developer</span></h1>
+        <div id="typed" class="typed">Belajar • Membangun • Berkembang</div>
+        <p>
+          Saya seorang pemula yang sedang belajar menjadi web developer. 
+          Saya tertarik pada dunia pemrograman karena ingin membuat website yang berguna 
+          dan menarik bagi orang lain.
+        </p>
+        <div class="cta">
+          <a href="/cv.pdf" class="primary" download>Download CV</a>
+          <a class="btn" href="#projects">Lihat Project</a>
+        </div>
+      </div>
+    </main>
+
+    <!-- About -->
+    <section id="about" class="fade">
+      <h2>About Me</h2>
+      <p class="muted">
+        Saya baru memulai perjalanan saya di dunia pemrograman web. 
+        Saat ini saya fokus mempelajari dasar-dasar HTML, CSS, dan JavaScript. 
+        Saya percaya bahwa dengan kerja keras dan konsistensi, 
+        saya bisa menjadi developer profesional di masa depan.
+      </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="fade">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill">
+          <strong>HTML</strong>
+          <div class="bar"><div class="fill" style="width:70%"></div></div>
+        </div>
+        <div class="skill">
+          <strong>CSS</strong>
+          <div class="bar"><div class="fill" style="width:65%"></div></div>
+        </div>
+        <div class="skill">
+          <strong>JavaScript</strong>
+          <div class="bar"><div class="fill" style="width:50%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="fade">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="card">
+          <h3>Website Sederhana</h3>
+          <p class="muted">
+            Proyek latihan membuat halaman profil sederhana menggunakan HTML dan CSS.
+          </p>
+        </article>
+        <article class="card">
+          <h3>To-Do List</h3>
+          <p class="muted">
+            Aplikasi tugas sederhana menggunakan JavaScript untuk menambah dan menghapus daftar kegiatan.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="fade">
+      <h2>Contact</h2>
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Silakan hubungi saya melalui email: email@example.com')">
+        <input type="text" placeholder="Nama" required />
+        <input type="email" placeholder="Email" required />
+        <textarea placeholder="Pesan..." required></textarea>
+        <button class="primary" type="submit">Kirim Pesan</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="fade">
+      © <span id="year"></span> Fadl Muhammad Ghazaly — Belajar dan Berkembang.
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
